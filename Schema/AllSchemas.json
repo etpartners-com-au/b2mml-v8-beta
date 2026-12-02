@@ -28751,6 +28751,9 @@
 					},
 					"type": "array"
 				},
+				"Duration": {
+					"$ref": "#/$defs/DurationType"
+				},
 				"EffectiveEndDate": {
 					"$ref": "#/$defs/DateTimeType"
 				},
